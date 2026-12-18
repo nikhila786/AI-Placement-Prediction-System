@@ -1,0 +1,292 @@
+/* =====================================================
+   AI Student Placement Prediction System
+   style.css — Ledger & Brass theme
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+:root{
+    --ink:#12233d;
+    --ink-soft:#3c526f;
+    --paper:#e9edf3;
+    --card:#ffffff;
+    --line:#d7dde6;
+    --brass:#c99a3d;
+    --brass-dark:#a67c26;
+    --brass-tint:#f6ecd6;
+    --success:#2f7d4f;
+    --success-bg:#e8f5ec;
+    --radius:10px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', Helvetica, sans-serif;
+    background:
+        linear-gradient(180deg, var(--ink) 0%, var(--ink) 220px, var(--paper) 220px);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:56px 20px 80px;
+}
+
+/* ===========================
+        Main Container
+=========================== */
+
+.page{
+    width:100%;
+    max-width:920px;
+}
+
+.masthead{
+    color:#f4f6fa;
+    padding-bottom:28px;
+}
+
+.masthead .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--brass);
+    margin-bottom:10px;
+}
+
+h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:38px;
+    letter-spacing:-0.01em;
+}
+
+.masthead p{
+    margin-top:10px;
+    color:#c3ccdb;
+    line-height:24px;
+    max-width:560px;
+}
+
+.container{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:0 20px 45px rgba(18,35,61,0.12);
+    overflow:hidden;
+}
+
+/* ===========================
+        Form Sections
+=========================== */
+
+.section{
+    padding:30px 36px;
+    border-bottom:1px solid var(--line);
+}
+
+.section:last-of-type{
+    border-bottom:none;
+}
+
+.section-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    margin-bottom:22px;
+}
+
+.section-head .num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--brass-dark);
+    background:var(--brass-tint);
+    border-radius:5px;
+    padding:2px 8px;
+}
+
+.section-head h2{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:19px;
+    color:var(--ink);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:22px;
+    align-items:end;
+}
+
+.field{
+    display:flex;
+    flex-direction:column;
+}
+
+/* ===========================
+          Labels
+=========================== */
+
+label{
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-bottom:8px;
+}
+
+/* ===========================
+     Inputs & Dropdowns
+=========================== */
+
+input, select{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid var(--line);
+    border-radius:7px;
+    font-size:15px;
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--ink);
+    background:#fbfcfd;
+    outline:none;
+    transition:border-color 0.2s, box-shadow 0.2s;
+}
+
+select{
+    font-family:'Inter', sans-serif;
+    background:#fbfcfd
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8'><path d='M1 1l5 5 5-5' stroke='%2312233d' stroke-width='1.6' fill='none'/></svg>")
+        no-repeat right 14px center;
+    appearance:none;
+    -webkit-appearance:none;
+}
+
+input::placeholder{
+    font-family:'Inter', sans-serif;
+    color:#a7b1c0;
+}
+
+input:focus, select:focus{
+    border-color:var(--brass);
+    box-shadow:0 0 0 3px rgba(201,154,61,0.18);
+}
+
+/* ===========================
+          Button
+=========================== */
+
+.submit-row{
+    padding:28px 36px 34px;
+    background:var(--paper);
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:var(--ink);
+    color:#fdfbf6;
+    font-family:'Inter', sans-serif;
+    font-weight:600;
+    font-size:15px;
+    letter-spacing:0.01em;
+    cursor:pointer;
+    transition:background 0.2s, transform 0.15s;
+}
+
+button:hover{
+    background:var(--brass-dark);
+}
+
+button:active{
+    transform:translateY(1px);
+}
+
+/* ===========================
+      Result Page
+=========================== */
+
+.result-wrap{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:0 20px 45px rgba(18,35,61,0.12);
+    padding:48px;
+    text-align:center;
+}
+
+.seal{
+    width:64px;
+    height:64px;
+    margin:0 auto 22px;
+    border-radius:50%;
+    background:var(--brass-tint);
+    border:2px solid var(--brass);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Fraunces', serif;
+    font-size:26px;
+    color:var(--brass-dark);
+}
+
+.result-wrap h1{
+    color:var(--ink);
+    font-size:26px;
+    margin-bottom:6px;
+}
+
+.result-wrap .sub{
+    color:var(--ink-soft);
+    font-size:14px;
+    margin-bottom:26px;
+}
+
+.result{
+    padding:26px;
+    border-radius:8px;
+    background:var(--success-bg);
+    border:1px solid #bfe3cc;
+    color:var(--success);
+    font-family:'Fraunces', serif;
+    font-size:26px;
+    font-weight:600;
+}
+
+.button-area{
+    margin-top:28px;
+}
+
+.button-area a{
+    text-decoration:none;
+}
+
+.button-area button{
+    background:var(--ink);
+}
+
+/* ===========================
+      Responsive Design
+=========================== */
+
+@media(max-width:760px){
+
+    body{ padding:32px 14px 60px; }
+    .grid{ grid-template-columns:1fr 1fr; }
+    h1{ font-size:28px; }
+}
+
+@media(max-width:520px){
+
+    .section{ padding:24px 20px; }
+    .submit-row{ padding:22px 20px 28px; }
+    .grid{ grid-template-columns:1fr; }
+    .result-wrap{ padding:32px 22px; }
+}

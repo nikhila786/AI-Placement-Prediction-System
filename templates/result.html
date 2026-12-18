@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Placement Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="page" style="max-width:540px;">
+
+    <div class="masthead" style="text-align:center;">
+        <div class="eyebrow">Placement Analytics</div>
+        <h1 style="font-size:28px;">Prediction Result</h1>
+    </div>
+
+    <div class="result-wrap">
+
+        <div class="seal">AI</div>
+        <p class="sub">Based on the details submitted</p>
+
+        <div class="result">
+            {{ prediction }}
+        </div>
+
+        <div class="button-area">
+            <a href="/">
+                <button>Predict Another Student</button>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
